@@ -1,0 +1,21 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "C:\\Users\\Kauan\\Desktop\\JogoDaForcaDS\\JogoDaForcaDS\\Form1.resx",
+    "C:\\Users\\Kauan\\Desktop\\JogoDaForcaDS\\JogoDaForcaDS\\Jogo1P.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}
